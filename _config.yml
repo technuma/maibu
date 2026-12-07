@@ -1,0 +1,5 @@
+title: まいぶ
+description: はてなブックマークの非公式 iOS クライアント
+lang: ja
+exclude:
+  - README.md
