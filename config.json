@@ -1,8 +1,4 @@
 {
-  "notice": null,
-  "ads": {
-    "enabled": false,
-    "position": 5,
-    "items": []
-  }
+  "minimumVersion": null,
+  "notice": null
 }
