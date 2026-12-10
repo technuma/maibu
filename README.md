@@ -1,39 +1,7 @@
-# てくぶ
+# てくぶ サポート
 
-はてなブックマークの非公式 iOS クライアント「てくぶ」のサポートページです。
+はてなブックマークの非公式 iOS アプリ「てくぶ」のサポートページ(GitHub Pages)です。アプリのソースコードは置いていません。
 
-- サポート: https://technuma.github.io/tekubu/
-- プライバシーポリシー: https://technuma.github.io/tekubu/privacy/
-- 不具合の報告・ご要望: [Issues](https://github.com/technuma/tekubu/issues)
-
-## 古いバージョンを使えなくする・お知らせを出す(`config.json`)
-
-`config.json` を書き換えると、アプリをアップデートしなくても、次のことができます。
-
-- `minimumVersion` より古いバージョンのアプリを使えなくする(「アップデートしてください」の画面と App Store へのボタンだけ出す)
-- 人気・新着の一覧の一番上に「お知らせ」を出す
-
-push すると GitHub Pages に反映され、アプリには最大で1時間ほどで届きます(起動時と前面に戻ったときに読み直すため)。
-
-```json
-{
-  "minimumVersion": "1.1.0",
-  "notice": {
-    "id": "2027-01-maintenance",
-    "title": "はてなのメンテナンスのお知らせ",
-    "message": "1月10日 2:00〜4:00 は、ブックマークの追加ができません。",
-    "url": "https://example.com/details"
-  }
-}
-```
-
-- `minimumVersion`: これより古いバージョンを使えなくする。止めないときは `null`。
-  - **必ず文字列で書く**(`"1.1.0"`。`1.1` のように数字で書くとファイル全体が読めず、何もしない)。
-  - 1.10 は 1.9 より新しい、1.1 と 1.1.0 は同じとして比べる。
-  - **新しいバージョンが App Store で公開されてから上げる**。審査中や公開前に上げると、アップデートできないまま全員が使えなくなる。
-  - 上げすぎたときは、下げて push すれば戻る(止まっている間のアプリは、前面に戻るたびに読み直す)。
-- `notice`: 一覧の一番上に出すお知らせ。出さないときは `null`。`id` と `title` は必須、`message` と `url` は省略できる。
-  利用者が閉じたお知らせは、同じ `id` の間は出ない(出し直すときは `id` を変える)。
-- リンクは `https://` のものだけ使える。
-- JSON を書き間違えると、何もしない(古いバージョンも止まらない)。push 前に `python3 -m json.tool config.json` などで確認する。
-  ファイルを消したときも何もしない。
+- サポート: https://technuma.github.io/tekubu-support/
+- プライバシーポリシー: https://technuma.github.io/tekubu-support/privacy/
+- 不具合の報告・ご要望: [Issues](https://github.com/technuma/tekubu-support/issues)

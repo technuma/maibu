@@ -10,7 +10,7 @@ title: てくぶ
 
 ## お問い合わせ
 
-不具合の報告やご要望は、[GitHub の Issues](https://github.com/technuma/tekubu/issues/new) からお願いします(GitHub のアカウントが必要です)。
+不具合の報告やご要望は、[GitHub の Issues](https://github.com/technuma/tekubu-support/issues/new) からお願いします(GitHub のアカウントが必要です)。
 書き込んだ内容は公開されるので、個人情報やパスワードは書かないでください。
 
 ## よくある質問
